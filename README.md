@@ -1,71 +1,49 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif">
-  <img alt="Manikanta Potnuru, full stack developer in Hyderabad" src="assets/hero-light.gif" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.gif">
-  <img alt="Full stack developer. Based in Hyderabad. React, Next.js, TypeScript. Analytica Enterprise Solutions." src="assets/typing-light.gif" width="100%">
-</picture>
-
-I build product interfaces with React, Next.js, and TypeScript, and the APIs behind them with Node.js, Spring Boot, and GraphQL. I work at Analytica Enterprise Solutions in Hyderabad. From November 2022 to March 2023 I interned at Inflolabs on the Revidd platform.
-
-### Featured
-
-<p align="center">
-  <a href="https://jev-dino-runner.run.dflow.sh">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/dino-dark.png">
-      <img alt="Jev dino runner. A decision model chooses jump, duck, or run." src="assets/dino-light.png" width="48%">
-    </picture>
-  </a>
-  <a href="https://manikanta.net">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png">
-      <img alt="Portfolio. React, Next.js, and TypeScript." src="assets/portfolio-light.png" width="48%">
-    </picture>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/manikanta9176/traffic-sign-detection">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/signs-dark.png">
-      <img alt="Traffic signs. A custom CNN for roadside signs." src="assets/signs-light.png" width="48%">
-    </picture>
-  </a>
+<p>
+<a href="https://manikanta.net/">
+  <img src="./assets/flying-islands.webp" width="100%" alt="Manikanta Potnuru · Senior Full-Stack Developer · Explore Flying Islands">
+</a>
 </p>
 
-**[Jev dino runner](https://jev-dino-runner.run.dflow.sh)** — play the live build, or read the [source](https://github.com/manikanta9176/jev-dino-runner).
-
-**[Portfolio](https://manikanta.net)** — [source](https://github.com/manikanta9176/portfolio).
-
-**[Traffic-sign detection](https://github.com/manikanta9176/traffic-sign-detection)** — a custom CNN. The same period includes disease classification with an SVM, drug recommendation from review sentiment, and a term paper on fake-profile detection.
-
-### Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
-  <img alt="React, Next.js, TypeScript, Node.js, GraphQL, Spring Boot, Python, SQL" src="assets/stack-light.png" width="100%">
-</picture>
-
-Also Strapi, Hasura, Tailwind, Redux, PostgreSQL, MongoDB, and Java. CodeChef peak rating **1551**. Fourth place in the ACM GMRIT monthly Codethon, 2021.
-
-### Stats
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png">
-  <img alt="2,308 commits, 622 in the past year, 287 pull requests, 324 issues, rank B." src="assets/stats-light.png" width="100%">
-</picture>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/manikanta9176/manikanta9176/output/snake.gif" alt="Snake animation moving across the GitHub contribution graph">
+  <strong><a href="https://manikanta.net/">Portfolio</a></strong> ·
+  <a href="https://manikanta.net/resume">Résumé</a> ·
+  <a href="https://www.linkedin.com/in/manikantapotnuru/">LinkedIn</a> ·
+  <a href="mailto:manikantapotnuru9176@gmail.com">Email</a>
 </p>
 
-### Connect
+I’m Mani, a full-stack developer in **Hyderabad, India**. At **Analytica Enterprise Solutions**, I build React and Next.js applications and connect them to APIs and content platforms. My day-to-day tools include TypeScript, Node.js, GraphQL and PostgreSQL.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.png">
-  <img alt="Let's build. Hyderabad." src="assets/connect-light.png" width="100%">
-</picture>
+Outside work, I make browser tools for everyday tasks and games I can play with friends.
 
-[manikanta.net](https://manikanta.net) · [LinkedIn](https://www.linkedin.com/in/manikantapotnuru/) · [X](https://x.com/manikanta9176) · [Email](mailto:manikantapotnuru9176@gmail.com)
+## Flying Islands
+
+I built [my portfolio](https://manikanta.net/) with Next.js and Three.js. You can walk between four floating islands, ring the castle doorbell and meet my animated double. My favorite spot is the garden pond.
+
+Choose **Enter castle → Visit pond → Change weather**. Try **Snow**, then **Sunny** to watch meltwater raise the waterline. When it rains, the birds take shelter in the trees.
+
+[Read the simulation code](https://github.com/manikanta9176/portfolio/blob/5425c0023bf7d577c5708670ed2acaf9cb8dbb2e/src/lib/habitat.ts) · [See how the pond is rendered](https://github.com/manikanta9176/portfolio/blob/5425c0023bf7d577c5708670ed2acaf9cb8dbb2e/src/keep/pond.ts)
+
+## More projects
+
+| Source code | Live demo |
+| --- | --- |
+| **[Everyday Tools](https://github.com/manikanta9176/everyday-tools)** | [Compare JSON or compress an image](https://tools.manikanta.net/) in your browser. Your files stay on your device. |
+| **[PlayDeck](https://github.com/manikanta9176/boardcraft)** | [Pick one of 17 games](https://boardcraft-nu.vercel.app/). Play solo, share a screen or invite a friend to a WebRTC match. |
+| **[Uivaro Terrace](https://github.com/manikanta9176/uivaro-terrace)** | [Inspect a deployment](https://uivaro-terrace.vercel.app/). Trace service connections and search logs in a sample environment. |
+| **[Riskline](https://github.com/manikanta9176/riskline)** | [Paste a Git diff](https://riskline-ten.vercel.app/) to see what might break and which checks to run before merging. |
+
+<details>
+<summary><strong>Earlier work and experiments</strong></summary>
+
+I worked on Java and Spring Boot microservices for **Revidd** during my internship at Inflolabs. I studied computer science and engineering at **GMR Institute of Technology**, where I built a [traffic sign classifier](https://github.com/manikanta9176/traffic-sign-detection) in Python.
+
+I also experimented with game AI in [Jev Dino Runner](https://github.com/manikanta9176/jev-dino-runner). A model uses a short physics forecast to decide when to jump, duck or keep running.
+
+</details>
+
+<details>
+<summary><strong>My contribution graph in motion</strong></summary>
+
+![A snake follows the squares of my GitHub contribution graph](https://raw.githubusercontent.com/manikanta9176/manikanta9176/output/snake.gif)
+
+</details>
