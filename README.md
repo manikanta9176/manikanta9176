@@ -1,6 +1,9 @@
 <p>
 <a href="https://manikanta.net/">
-  <img src="./assets/flying-islands.webp" width="100%" alt="Manikanta Potnuru · Senior Full-Stack Developer · Explore Flying Islands">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/still.webp">
+    <img src="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/flying-islands.svg" width="100%" alt="Manikanta Potnuru · Senior Full-Stack Developer · Explore Flying Islands">
+  </picture>
 </a>
 </p>
 
