@@ -1,6 +1,9 @@
 name: generate animation
 
 on:
+  pull_request:
+    branches:
+      - main
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
@@ -24,6 +27,7 @@ jobs:
             dist/snake.gif?color_snake=ffffff&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353&color_background=#0d1117
 
       - name: publish snake gif
+        if: github.event_name != 'pull_request'
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
