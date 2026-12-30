@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="116" height="44" viewBox="0 0 116 44" fill="none">
+<title>Résumé</title>
+<rect x="1" y="1" width="114" height="40" rx="11" fill="#0b2035" stroke="#44607b"/>
+ <g transform="translate(13 12) scale(0.76)" stroke="#ffcf81" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h4"/></g>
+ <text x="70" y="26.4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14.2" font-weight="600" fill="#ffedca" text-anchor="middle">Résumé</text>
+</svg>
