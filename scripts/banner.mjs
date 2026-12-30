@@ -1,3 +1,4 @@
+import { projects, renderCard } from './banner-cards.mjs'
 import { copyFileSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
@@ -165,5 +166,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     if (name === phase) writeFileSync(join(dir, 'flying-islands.svg'), svg)
   }
   copyFileSync(new URL(`../assets/sky/${phase}.webp`, import.meta.url), join(dir, 'still.webp'))
+  const cards = join(dir, 'cards')
+  mkdirSync(cards, { recursive: true })
+  for (const id of projects) {
+    writeFileSync(join(cards, id + '.svg'), renderCard(id, phase))
+    writeFileSync(join(cards, id + '-still.svg'), renderCard(id, phase, true))
+  }
   console.log(phase)
 }

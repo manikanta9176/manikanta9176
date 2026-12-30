@@ -3,10 +3,10 @@ name: Flying Islands
 on:
   pull_request:
     branches: [main]
-    paths: ['assets/sky/**', 'scripts/banner*.mjs', '.github/workflows/banner.yml']
+    paths: ['assets/sky/**', 'assets/ui/**', 'scripts/banner*.mjs', '.github/workflows/banner.yml']
   push:
     branches: [main]
-    paths: ['assets/sky/**', 'scripts/banner*.mjs', '.github/workflows/banner.yml']
+    paths: ['assets/sky/**', 'assets/ui/**', 'scripts/banner*.mjs', '.github/workflows/banner.yml']
   workflow_dispatch:
   schedule:
     # UTC. Check more often around Hyderabad's dawn and dusk, including summer.
@@ -47,7 +47,7 @@ jobs:
         run: |
           phase=$(node scripts/banner.mjs published)
           cd published
-          git add flying-islands.svg still.webp previews/*.svg
+          git add flying-islands.svg still.webp previews/*.svg cards/*.svg
           if git diff --cached --quiet; then
             echo "Already showing $phase"
             exit 0

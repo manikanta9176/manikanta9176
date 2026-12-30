@@ -35,3 +35,35 @@ test('all four scenes are deterministic, self-contained and script-free', () => 
   }
   assert.equal(backgrounds.size, 4)
 })
+
+import { projects, renderCard } from './banner-cards.mjs'
+
+test('every project has its own animation and a matching still at each solar phase', () => {
+  const motion = { tools: 'turn', play: 'toss', terrace: 'transmit', risk: 'sweep' }
+  assert.deepEqual(projects, Object.keys(motion))
+  for (const id of projects) {
+    const settings = new Set()
+    let caption
+    for (const phase of phases) {
+      const svg = renderCard(id, phase)
+      const still = renderCard(id, phase, true)
+      assert.ok(svg.includes('animation:' + motion[id]))
+      assert.ok(svg.includes('prefers-reduced-motion'))
+      assert.ok(!/animation:|@keyframes|<animate/.test(still))
+      assert.ok(svg === renderCard(id,phase))
+      const filter = svg.match(/<feColorMatrix[^>]+>/)?.[0]
+      assert.ok(filter && still.includes(filter))
+      settings.add(filter)
+      for (const card of [svg,still]) {
+        const contents = card.replace(/base64,[^"]+/g, '')
+        assert.doesNotMatch(contents, /<script|href="https?:|NaN|undefined/)
+        assert.match(contents, /viewBox="0 0 416 252"/)
+        assert.equal((contents.match(/<text /g) || []).length, 3)
+        const label = contents.slice(contents.indexOf('<text '))
+        caption ??= label
+        assert.equal(label,caption)
+      }
+    }
+    assert.equal(settings.size, phases.length)
+  }
+})
