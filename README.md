@@ -19,10 +19,22 @@
 
 <p align="center">
   <img src="./assets/ui/explore.svg" width="384" alt="Explore my projects"><br>
-  <a href="https://tools.manikanta.net/"><img src="./assets/ui/tools.svg" width="416" alt="Everyday Tools · Compare JSON or shrink images without uploading your files."></a>
-  <a href="https://boardcraft-nu.vercel.app/"><img src="./assets/ui/play.svg" width="416" alt="PlayDeck · Play 17 games solo, side by side or with a friend over WebRTC."></a>
-  <a href="https://uivaro-terrace.vercel.app/"><img src="./assets/ui/terrace.svg" width="416" alt="Uivaro Terrace · Trace services and search logs in a sample deployment."></a>
-  <a href="https://riskline-ten.vercel.app/"><img src="./assets/ui/risk.svg" width="416" alt="Riskline · Check a Git diff for risks and see which tests to run."></a>
+  <a href="https://tools.manikanta.net/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/cards/tools-still.svg">
+    <img src="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/cards/tools.svg" width="416" alt="Everyday Tools · Compare JSON or shrink images without uploading your files.">
+  </picture></a>
+  <a href="https://boardcraft-nu.vercel.app/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/cards/play-still.svg">
+    <img src="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/cards/play.svg" width="416" alt="PlayDeck · Play 17 games solo, side by side or with a friend over WebRTC.">
+  </picture></a>
+  <a href="https://uivaro-terrace.vercel.app/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/cards/terrace-still.svg">
+    <img src="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/cards/terrace.svg" width="416" alt="Uivaro Terrace · Trace services and search logs in a sample deployment.">
+  </picture></a>
+  <a href="https://riskline-ten.vercel.app/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/cards/risk-still.svg">
+    <img src="https://raw.githubusercontent.com/manikanta9176/manikanta9176/banner/cards/risk.svg" width="416" alt="Riskline · Check a Git diff for risks and see which tests to run.">
+  </picture></a>
 </p>
 
 <p align="center">
